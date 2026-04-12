@@ -38,8 +38,8 @@ export const projects: Project[] = [
 
     advancedConcept: "Implemented API rate limiting using Leaky Bucket and Token Bucket algorithms, and designed event-driven email notifications using publishers and consumers to decouple services.",
 
-    githubUrl: "https://github.com/yourusername/ecommerce",
-    liveUrl: "https://ecommerce.example.com"
+    githubUrl: "https://github.com/Khan2001631/ecommerce",
+    // liveUrl: "https://ecommerce.example.com"
   },
 
   {
@@ -59,9 +59,9 @@ export const projects: Project[] = [
 
     techStack: ["React", "TypeScript", "Tailwind CSS", "Spring Boot", "LangChain", "Weaviate"],
 
-    advancedConcept: "Integrated vector database (Weaviate) with LangChain to enable semantic evaluation and retrieval-based processing for descriptive answers.",
+    advancedConcept: "Will implement Integrated vector database (Weaviate) with LangChain to enable semantic evaluation and retrieval-based processing for descriptive answers.",
 
-    githubUrl: "https://github.com/yourusername/quiz-app"
+    githubUrl: "https://github.com/Khan2001631/QuizGalaxy"
   }
 ];
 
